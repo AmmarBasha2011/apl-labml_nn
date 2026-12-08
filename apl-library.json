@@ -1,0 +1,20 @@
+{
+  "name": "labml_nn",
+  "package": "labml-nn",
+  "version": "1.0.0",
+  "title": "مكتبة labml_nn — مكتبة labml_nn للغة APL للغة APL",
+  "description": "مكتبة labml_nn للغة APL. كلمات عربية للغة APL تلف حزمة labml_nn.",
+  "entry": "labml_nn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "labml-nn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "labml_nn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-labml_nn"
+}
